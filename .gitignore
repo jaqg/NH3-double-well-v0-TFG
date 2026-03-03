@@ -1,0 +1,14 @@
+*.o
+*.mod
+*.a
+doble_pozo_NH3
+__pycache__/
+*.pyc
+**/out-*.dat
+**/*.pdf
+**/*.svg
+*.swp
+*~
+.DS_Store
+CLAUDE*.md
+notas-*.md
